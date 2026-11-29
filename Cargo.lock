@@ -125,7 +125,7 @@ dependencies = [
 [[package]]
 name = "ebi_activity_key"
 version = "0.0.9"
-source = "git+https://github.com/BPM-Research-Group/Ebi_activity_key.git#119968751e03ea649377691fa7f666dfc09426ea"
+source = "git+https://github.com/BPM-Research-Group/Ebi_activity_key.git#2b715691a0248eb50d2e55ea023da37c703bfa9e"
 dependencies = [
  "fnv",
  "intmap",
