@@ -125,8 +125,7 @@ dependencies = [
 [[package]]
 name = "ebi_activity_key"
 version = "0.0.9"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "505509107d3791d9529fe83d8a94fcb8dd6249f9b22d85e982ad9808af63ad4c"
+source = "git+https://github.com/BPM-Research-Group/Ebi_activity_key.git#119968751e03ea649377691fa7f666dfc09426ea"
 dependencies = [
  "fnv",
  "intmap",

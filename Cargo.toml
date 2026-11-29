@@ -35,7 +35,7 @@ testactivities = ["ebi_activity_key/testactivities"]
 
 [dependencies]
 ebi_derive = "0.2.15"
-ebi_activity_key = "0.0.9"
+ebi_activity_key = { git = "https://github.com/BPM-Research-Group/Ebi_activity_key.git", version = "0.0.9" }
 ebi_arithmetic = { git = "https://github.com/BPM-Research-Group/Ebi_arithmetic.git", version = "0.3.17" }
 anyhow = "1.0.105"
 strum = "0.28.0"
