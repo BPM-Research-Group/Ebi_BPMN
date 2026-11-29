@@ -206,7 +206,7 @@ impl TranslateActivityKey for BusinessProcessModelAndNotation {
     }
 }
 
-#[cfg(any(test, feature = "testactivities"))]
+#[cfg(any(test, doctest, feature = "testactivities"))]
 impl TestActivityKey for BusinessProcessModelAndNotation {
     fn test_activity_key(&self) {
         for element in self.elements() {
@@ -220,8 +220,7 @@ impl TestActivityKey for BusinessProcessModelAndNotation {
 #[cfg(test)]
 mod tests {
     use crate::BusinessProcessModelAndNotation;
-    use ebi_activity_key::TranslateActivityKey;
-    use ebi_activity_key::has_activity_key::TestActivityKey;
+    use ebi_activity_key::{TranslateActivityKey, TestActivityKey};
     use std::fs::{self};
 
     #[test]

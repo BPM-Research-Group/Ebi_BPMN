@@ -17,7 +17,7 @@ impl Writable for BPMNManualTask {
     ) -> anyhow::Result<()> {
         x.create_element("manualTask")
             .with_attribute(("id", self.id.as_str()))
-            .with_attribute(("name", bpmn.activity_key.deprocess_activity(&self.activity)))
+            .with_attribute(("name", bpmn.activity_key.activity_to_label(&self.activity)))
             .write_inner_content(|x| {
                 write_external_sequence_flows!(x, self, parent);
                 Ok(())

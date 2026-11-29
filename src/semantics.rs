@@ -405,7 +405,7 @@ pub(crate) mod tests {
         //execute task
         assert_eq!(
             bpmn.activity_key
-                .deprocess_activity(&bpmn.get_transition_activity(1, &marking).unwrap()),
+                .activity_to_label(&bpmn.get_transition_activity(1, &marking).unwrap()),
             "Register claim\n(2min)"
         );
         bpmn.execute_transition(&mut marking, 1).unwrap();
@@ -449,7 +449,7 @@ pub(crate) mod tests {
         //execute task
         assert_eq!(
             bpmn.activity_key
-                .deprocess_activity(&bpmn.get_transition_activity(5, &marking).unwrap()),
+                .activity_to_label(&bpmn.get_transition_activity(5, &marking).unwrap()),
             "Check easy claim\n(5 min)"
         );
         bpmn.execute_transition(&mut marking, 5).unwrap();
@@ -665,7 +665,7 @@ pub(crate) mod tests {
         // execute task
         assert_eq!(
             bpmn.activity_key
-                .deprocess_activity(&bpmn.get_transition_activity(3, &marking).unwrap()),
+                .activity_to_label(&bpmn.get_transition_activity(3, &marking).unwrap()),
             ""
         );
         assert!(!bpmn.is_transition_silent(3, &marking));
@@ -777,7 +777,7 @@ pub(crate) mod tests {
         //execute collapsed sub-process
         assert_eq!(
             bpmn.activity_key
-                .deprocess_activity(&bpmn.get_transition_activity(5, &marking).unwrap()),
+                .activity_to_label(&bpmn.get_transition_activity(5, &marking).unwrap()),
             ""
         );
         bpmn.execute_transition(&mut marking, 5).unwrap();
@@ -845,7 +845,7 @@ pub(crate) mod tests {
         // execute collapsed sub-process
         assert_eq!(
             bpmn.activity_key
-                .deprocess_activity(&bpmn.get_transition_activity(2, &marking).unwrap()),
+                .activity_to_label(&bpmn.get_transition_activity(2, &marking).unwrap()),
             "collapsed subprocess"
         );
         bpmn.execute_transition(&mut marking, 2).unwrap();

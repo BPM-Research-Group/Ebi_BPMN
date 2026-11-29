@@ -271,7 +271,7 @@ impl Transitionable for BPMNTask {
             "task `{}`; internal transition {}; label `{}`",
             self.id,
             transition_index,
-            bpmn.activity_key.deprocess_activity(&self.activity)
+            bpmn.activity_key.activity_to_label(&self.activity)
         ))
     }
 
