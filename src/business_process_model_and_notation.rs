@@ -220,7 +220,7 @@ impl TestActivityKey for BusinessProcessModelAndNotation {
 #[cfg(test)]
 mod tests {
     use crate::BusinessProcessModelAndNotation;
-    use ebi_activity_key::{TranslateActivityKey, TestActivityKey};
+    use ebi_activity_key::{TestActivityKey, TranslateActivityKey};
     use std::fs::{self};
 
     #[test]
