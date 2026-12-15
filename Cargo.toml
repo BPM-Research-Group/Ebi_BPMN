@@ -35,12 +35,12 @@ testactivities = ["ebi_activity_key/testactivities"]
 
 [dependencies]
 ebi_derive = "0.2.15"
-ebi_activity_key = "0.0.6"
+ebi_activity_key = "0.0.10"
 ebi_arithmetic = { git = "https://github.com/BPM-Research-Group/Ebi_arithmetic.git", version = "0.3.17" }
 anyhow = "1.0.105"
 strum = "0.28.0"
 strum_macros = "0.28.0"
-itertools = "0.15.0"
+itertools = "0.16.0"
 quick-xml = { version = "0.42.0", features = ["serialize"] }
 bitvec = "1.1.1"
 layout-rs = "0.1.3"
