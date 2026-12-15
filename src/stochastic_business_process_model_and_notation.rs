@@ -139,7 +139,7 @@ impl TranslateActivityKey for StochasticBusinessProcessModelAndNotation {
     }
 }
 
-#[cfg(any(test, feature = "testactivities"))]
+#[cfg(any(test, doctest, feature = "testactivities"))]
 impl TestActivityKey for StochasticBusinessProcessModelAndNotation {
     fn test_activity_key(&self) {
         self.bpmn.test_activity_key()

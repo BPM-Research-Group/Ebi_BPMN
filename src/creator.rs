@@ -20,6 +20,8 @@ use crate::{
     traits::{objectable::BPMNObject, searchable::Searchable},
 };
 use anyhow::{Result, anyhow};
+#[cfg(any(test, doctest, feature = "testactivities"))]
+use ebi_activity_key::TestActivityKey;
 use ebi_activity_key::{Activity, ActivityKey, HasActivityKey, TranslateActivityKey};
 use std::fmt::{Debug, Display};
 
@@ -728,6 +730,13 @@ impl HasActivityKey for BPMNCreator {
 impl TranslateActivityKey for BPMNCreator {
     fn translate_using_activity_key(&mut self, to_activity_key: &mut ActivityKey) {
         self.bpmn.translate_using_activity_key(to_activity_key);
+    }
+}
+
+#[cfg(any(test, doctest, feature = "testactivities"))]
+impl TestActivityKey for BPMNCreator {
+    fn test_activity_key(&self) {
+        self.bpmn.test_activity_key()
     }
 }
 

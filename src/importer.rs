@@ -183,7 +183,7 @@ mod tests {
             sbpmn
                 .bpmn
                 .activity_key
-                .deprocess_activity(&sbpmn.get_transition_activity(1, &marking).unwrap()),
+                .activity_to_label(&sbpmn.get_transition_activity(1, &marking).unwrap()),
             "Register claim\n(2min)"
         );
         sbpmn.execute_transition(&mut marking, 1).unwrap();

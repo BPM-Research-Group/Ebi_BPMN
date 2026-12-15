@@ -194,7 +194,7 @@ impl TranslateActivityKey for BusinessProcessModelAndNotation {
                     activity,
                     ..
                 })) => {
-                    *activity = translator.translate_activity(activity);
+                    *activity = translator.translate_activity(*activity);
                 }
                 element => {
                     panic!("Cannot translate {:?}", element);
@@ -206,7 +206,7 @@ impl TranslateActivityKey for BusinessProcessModelAndNotation {
     }
 }
 
-#[cfg(any(test, feature = "testactivities"))]
+#[cfg(any(test, doctest, feature = "testactivities"))]
 impl TestActivityKey for BusinessProcessModelAndNotation {
     fn test_activity_key(&self) {
         for element in self.elements() {
@@ -220,8 +220,7 @@ impl TestActivityKey for BusinessProcessModelAndNotation {
 #[cfg(test)]
 mod tests {
     use crate::BusinessProcessModelAndNotation;
-    use ebi_activity_key::TranslateActivityKey;
-    use ebi_activity_key::has_activity_key::TestActivityKey;
+    use ebi_activity_key::{TestActivityKey, TranslateActivityKey};
     use std::fs::{self};
 
     #[test]

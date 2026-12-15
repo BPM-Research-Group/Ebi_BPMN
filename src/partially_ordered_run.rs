@@ -261,7 +261,7 @@ impl PartiallyOrderedRun {
                     .and_if_not("Edge not found")?
                 {
                     let shape = layout::std_shapes::shapes::ShapeKind::Box(
-                        activity_key.deprocess_activity(activity).to_string(),
+                        activity_key.activity_to_label(activity).to_string(),
                     );
                     let look = StyleAttr::simple();
                     let orientation = Orientation::LeftToRight;

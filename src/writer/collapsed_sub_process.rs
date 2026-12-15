@@ -18,7 +18,7 @@ impl Writable for BPMNCollapsedSubProcess {
         x.create_element("subProcess")
             .with_attributes([
                 ("id", self.id.as_str()),
-                ("name", bpmn.activity_key.deprocess_activity(&self.activity)),
+                ("name", bpmn.activity_key.activity_to_label(&self.activity)),
             ])
             .write_inner_content(|x| {
                 write_external_sequence_flows!(x, self, parent);
