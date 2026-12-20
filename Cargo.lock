@@ -138,8 +138,8 @@ dependencies = [
 
 [[package]]
 name = "ebi_arithmetic"
-version = "0.3.19"
-source = "git+https://github.com/BPM-Research-Group/Ebi_arithmetic.git#77dd561e1e5f8057fecd92cd22060b62bbf8866d"
+version = "0.3.20"
+source = "git+https://github.com/BPM-Research-Group/Ebi_arithmetic.git#cee20497db109ac84979ec73f771e5dc95130f7a"
 dependencies = [
  "anyhow",
  "document-features",
@@ -155,7 +155,7 @@ dependencies = [
 
 [[package]]
 name = "ebi_bpmn"
-version = "0.0.59"
+version = "0.0.60"
 dependencies = [
  "anyhow",
  "bitvec",
